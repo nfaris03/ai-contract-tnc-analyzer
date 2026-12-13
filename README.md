@@ -72,3 +72,12 @@ The [UNCOVER AI scope extension](docs/uncover_ai_scope_extension.md) describes *
 ## Week 4 quality gate
 
 **GO WITH CONDITIONS (limited local development only).** The [Week 4 Data Quality & Bias Report](docs/week4_data_quality_report.md) verified 33/33 structurally valid records and 33/33 unique chunk IDs after fixing 15 initial ID collisions. The current manifest's checksum matches the corrected 33-record output. **Outstanding:** commit the corrected notebook, verify chunk boundaries and redistribution rights, and expand coverage beyond one agreement before retrieval/model evaluation. The prepared contract text remains private.
+
+## Week 5 — Model selection
+
+**Provisional: Qwen3-4B-Instruct-2507 (FP16).** Four models completed 40 synthetic inference items; the initial 7B quantisation failure is retained as 10 Not Tested records. Qwen3 achieved 80% exact classification, 100% evidence, 20% faithfulness and 2.11s median latency. Qwen 7B achieved 50% overall success but 35.48s median latency. Manual scores are preliminary. Real-contract integration remains HOLD pending licence/hosting and data permissions; improve prompting in Topic 6.
+
+- [MSDR v1.1](docs/week5_model_selection_decision_record.md)
+- [Synthetic evaluation specification](evaluation/week5_private_eval.json)
+- [Scored results](evaluation/week5_evaluation_results.csv)
+- [Reconstructed reproducible runner](notebooks/week5_model_selection.py) (historical raw outputs and metadata in evaluation/; original notebooks retained separately)
