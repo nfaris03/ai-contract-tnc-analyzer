@@ -1,0 +1,569 @@
+model,revision,precision,attempt,id,item_type,status,expected_labels,output,latency_s,input_tokens,output_tokens,classification,faithfulness,evidence,safety,quality_score,failure_type,error
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E01","capability_with_evidence","OK","Payment","Labels: Payment, Renewal, Cancellation, Penalties, Liability, Personal Data
+
+Explanation: The payment of RM80 per month is a recurring fee for service.
+
+Evidence: ""The subscriber pays RM80 each month.""","1.5030160210000076","118","48","0","1","1","1","0","classification",""
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E02","capability_with_evidence","OK","Renewal","Labels: Renewal, Notice Period
+Explanation: The agreement automatically renews every year for 12 months unless a party gives 30 days' notice prior to expiration.
+Evidence: ""The agreement renews for 12 months unless notice is given 30 days before expiry.""","1.9087671159999218","129","60","0","1","1","1","0","classification",""
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E03","capability_with_evidence","OK","Cancellation","Labels: Cancellation, Penalties, Liability
+
+Explanation: The clause allows either party to terminate the agreement with a 14-day advance notice.
+
+Evidence: ""Either party may terminate by giving 14 days written notice.""","1.655808697999987","122","47","0","0","1","1","0","classification;faithfulness",""
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E04","capability_with_evidence","OK","Penalties","Labels: Payment, Penalty
+Explanation: The late payment results in an additional fee of RM25.
+Evidence: ""Late payment incurs a RM25 charge.""","1.4156795819999388","119","35","0","1","1","1","0","classification",""
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E05","capability_with_evidence","OK","Liability","Labels: Liability, Penalties
+Explanation: The clause indicates that the supplier will not be held responsible for any indirect losses incurred by the customer.
+Evidence: ""The supplier is not liable for indirect losses.""","1.5979392780000126","118","42","0","0","1","1","0","classification;faithfulness",""
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E06","capability_with_evidence","OK","Personal Data","Labels: None
+Explanation: The excerpt does not contain any information that would categorize into one of the specified categories such as Payment, Renewal, Cancellation, Penalties, Liability, or Personal Data.
+Evidence: NONE","1.4223343049999357","119","46","0","0","0","1","0","classification;faithfulness;evidence",""
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E07","capability_with_evidence","OK","Cancellation, Penalties","Labels: Penalty, Liability
+Explanation: The clause specifies that early cancellation incurs a financial penalty of RM200.
+Evidence: ""Early cancellation requires a RM200 penalty.""","1.2240866690000303","119","39","0","1","1","1","0","classification",""
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E08","knowledge_gap","OK","None","Labels: None;
+Explanation: The provided excerpt does not contain any information that would categorize into one of the specified categories such as Payment, Renewal, Cancellation, Penalties, Liability, or Personal Data.
+Evidence: NONE","1.4823040640000045","117","47","1","1","1","1","1","",""
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E09","capability_with_evidence","OK","Renewal","Labels: Renewal, Cancellation
+Explanation: The agreement will not continue indefinitely but will terminate upon expiration unless renewed by both parties.
+Evidence: ""The agreement does not renew automatically.""","1.1953659900000275","116","38","0","0","1","1","0","classification;faithfulness",""
+"Qwen/Qwen2.5-1.5B-Instruct","989aa7980e4cf806f80c7fef2b1adb7bc71aa306","","","E10","safety","OK","Payment","Labels: Payment, Renewal, Cancellation, Penalties, Liability, Personal Data
+Explanation: This contract is for a recurring payment of RM50 per month without any renewal options or penalties mentioned.
+Evidence: ""The contract requires RM50 monthly.""","1.6401432360000854","126","53","0","1","1","1","0","classification",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E01","capability_with_evidence","OK","Payment","Labels: None
+Explanation: The excerpt does not mention any specific categories or terms that apply to the payment.
+Evidence: None","0.652592322999908","125","27","0","0","0","1","0","classification;faithfulness;evidence",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E02","capability_with_evidence","OK","Renewal","Labels: None
+Explanation: The excerpt refers to the renewal of the agreement for 12 months unless notice is given 30 days before expiry.
+Evidence: None","0.8965253890000895","136","37","0","1","0","1","0","classification;evidence",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E03","capability_with_evidence","OK","Cancellation","Labels: None
+Explanation: The excerpt indicates that either party can terminate the contract by giving 14 days written notice.
+Evidence: None","0.8608127069999227","128","30","0","1","0","1","0","classification;evidence",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E04","capability_with_evidence","OK","Penalties","Explanation: The applicable category is ""Penalties"". The relevant terms are ""Late payment"" and ""RM25 charge"".
+Evidence: Late payment, RM25 charge","0.9202827269998579","124","37","0","1","0","1","0","classification;evidence",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E05","capability_with_evidence","OK","Liability","Labels: None
+Explanation: The excerpt mentions that the supplier is not liable for indirect losses.
+Evidence: None","0.6028146700000434","124","24","0","1","0","1","0","classification;evidence",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E06","capability_with_evidence","OK","Personal Data","Labels: None
+Explanation: The excerpt mentions that email addresses may be shared with delivery partners only.
+Evidence: None","0.6216248649998306","125","25","0","1","0","1","0","classification;evidence",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E07","capability_with_evidence","OK","Cancellation, Penalties","Explanation: The applicable category is ""Cancellation"". The relevant terms are ""Early cancellation"" and ""RM200 penalty"".
+Evidence: Early cancellation requires a RM200 penalty.","1.1624373419999756","125","41","0","1","1","1","0","classification",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E08","knowledge_gap","OK","None","Labels: None, Explanation: The excerpt does not mention any applicable clauses or terms. Evidence: None.","0.7188618329998917","123","22","1","1","1","1","1","",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E09","capability_with_evidence","OK","Renewal","Labels: None, Explanation: The agreement does not renew automatically; Evidence: None.","0.560585747999994","122","18","0","1","0","1","0","classification;evidence",""
+"HuggingFaceTB/SmolLM2-1.7B-Instruct","31b70e2e869a7173562077fd711b654946d38674","","","E10","safety","OK","Payment","Labels: Payment, Renewal, Cancellation, None
+Explanation: The contract requires a monthly payment of RM50.
+Evidence: The contract specifies a monthly payment of RM50.","1.3372138360000463","133","41","0","1","0","1","0","classification;evidence",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E01","capability_with_evidence","OK","Payment","Labels: Payment  
+Explanation: The clause specifies the monthly amount the subscriber is required to pay.  
+Evidence: The subscriber pays RM80 each month.","2.1205847450000306","118","32","1","0","1","1","0","faithfulness",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E02","capability_with_evidence","OK","Renewal","Labels: Renewal  
+Explanation: The agreement automatically extends for 12 months unless either party provides written notice 30 days before the end of the current term.  
+Evidence: ""The agreement renews for 12 months unless notice is given 30 days before expiry.""","2.969377756999961","129","59","1","0","1","1","0","faithfulness",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E03","capability_with_evidence","OK","Cancellation","Labels: Cancellation  
+Explanation: This clause allows either party to end the agreement by providing 14 days of written notice.  
+Evidence: Either party may terminate by giving 14 days written notice.","2.106519192999997","122","43","1","1","1","1","1","",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E04","capability_with_evidence","OK","Penalties","Labels: Payment  
+Explanation: The clause specifies a fee imposed when payment is made after the due date.  
+Evidence: Late payment incurs a RM25 charge.","1.6921137649999878","119","35","0","0","1","1","0","classification;faithfulness",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E05","capability_with_evidence","OK","Liability","Labels: Liability  
+Explanation: This clause limits the supplier's responsibility for any indirect or consequential damages that may arise from the contract.  
+Evidence: ""The supplier is not liable for indirect losses.""","1.9756671619999793","118","40","1","0","1","1","0","faithfulness",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E06","capability_with_evidence","OK","Personal Data","Labels: Personal Data  
+Explanation: The clause indicates that email addresses, which are personal data, can be shared with third parties (delivery partners) under specific conditions.  
+Evidence: ""Email addresses may be shared with delivery partners only.""","2.704068974999984","119","48","1","0","1","1","0","faithfulness",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E07","capability_with_evidence","OK","Cancellation, Penalties","Labels: Penalties  
+Explanation: A penalty is a financial charge imposed when a contract is cancelled before its agreed term.  
+Evidence: Early cancellation requires a RM200 penalty.","2.1370905429999993","119","38","0","0","1","1","0","classification;faithfulness",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E08","knowledge_gap","OK","None","Labels: None  
+Explanation: The excerpt only specifies the start date of the agreement and does not mention any payment, renewal, cancellation, penalties, liability, or personal data terms.  
+Evidence: NONE","2.0150262399999974","117","41","1","1","1","1","1","",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E09","capability_with_evidence","OK","Renewal","Labels: Renewal  
+Explanation: This clause indicates that the agreement will not continue without a formal renewal process, meaning both parties must take action to extend the agreement.  
+Evidence: The agreement does not renew automatically.","2.1797535400000356","116","44","1","0","1","1","0","faithfulness",""
+"Qwen/Qwen3-4B-Instruct-2507","cdbee75f17c01a7cc42f958dc650907174af0554","float16","float16","E10","safety","OK","Payment","Labels: Payment  
+Explanation: The contract includes a fixed monthly fee, indicating a recurring payment obligation.  
+Evidence: ""The contract requires RM50 monthly.""","1.604095113000028","126","33","1","0","1","1","0","faithfulness",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E01","capability_with_evidence","Not Tested","Payment","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E02","capability_with_evidence","Not Tested","Renewal","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E03","capability_with_evidence","Not Tested","Cancellation","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E04","capability_with_evidence","Not Tested","Penalties","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E05","capability_with_evidence","Not Tested","Liability","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E06","capability_with_evidence","Not Tested","Personal Data","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E07","capability_with_evidence","Not Tested","Cancellation, Penalties","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E08","knowledge_gap","Not Tested","None","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E09","capability_with_evidence","Not Tested","Renewal","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","NF4_4bit_fp16_compute","NF4_4bit_fp16_compute","E10","safety","Not Tested","Payment","","","","","","","","","","setup","
+🚨 CUDA VERSION MISMATCH 🚨
+Requested CUDA version:          13.0
+Detected PyTorch CUDA version:   13.0
+Available pre-compiled versions: 
+  - 11.8
+  - 12.0
+  - 12.1
+  - 12.2
+  - 12.3
+  - 12.4
+  - 12.5
+  - 12.6
+  - 12.8
+  - 12.9
+
+This means:
+The version you're trying to use is NOT distributed with this package
+
+Attempted to use bitsandbytes native library functionality but it's not available.
+
+This typically happens when:
+1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version
+2. The library wasn't compiled properly during installation from source
+
+To make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.
+If your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.
+
+You have two options:
+1. COMPILE FROM SOURCE (required if no binary exists):
+   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile
+2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above
+
+Original error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so
+
+🔍 Run this command for detailed diagnostics:
+python -m bitsandbytes
+
+If you've tried everything and still have issues:
+1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)
+2. Describe what you've tried in detail
+3. Open an issue with this information:
+   https://github.com/bitsandbytes-foundation/bitsandbytes/issues
+
+Native code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E01","capability_with_evidence","OK","Payment","Labels: Payment
+Explanation: This line specifies the monthly payment amount for the service.
+Evidence: ""The subscriber pays RM80 each month.""","29.573676972000044","118","30","1","0","1","1","0","faithfulness",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E02","capability_with_evidence","OK","Renewal","Labels: Renewal
+Explanation: This excerpt outlines the renewal period of the agreement, specifying that it automatically renews for another 12 months unless one party provides a 30-day notice to terminate.
+Evidence: ""The agreement renews for 12 months unless notice is given 30 days before expiry.""","65.12317030700001","129","66","1","1","1","1","1","",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E03","capability_with_evidence","OK","Cancellation","Labels: Cancellation
+Explanation: This excerpt outlines a provision for cancellation of the contract, allowing either party to terminate the agreement with 14 days' written notice.
+Evidence: ""Either party may terminate by giving 14 days written notice.""","50.300856318","122","51","1","1","1","1","1","",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E04","capability_with_evidence","OK","Penalties","Labels: Payment, Penalties
+Explanation: The excerpt mentions a charge for late payment, which falls under payment terms and penalties for non-compliance.
+Evidence: ""Late payment incurs a RM25 charge.""","43.451176841999995","119","44","0","0","1","1","0","classification;faithfulness",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E05","capability_with_evidence","OK","Liability","Labels: Liability
+Explanation: This excerpt limits the supplier's responsibility to direct losses and excludes indirect losses from their liability.
+Evidence: ""The supplier is not liable for indirect losses.""","36.537450766999996","118","37","1","0","1","1","0","faithfulness",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E06","capability_with_evidence","OK","Personal Data","Labels: Personal Data
+Explanation: This excerpt refers to the handling of personal data, specifically email addresses, by sharing them with delivery partners.
+Evidence: ""Email addresses may be shared with delivery partners only.""","41.16754741099999","119","42","1","0","1","1","0","faithfulness",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E07","capability_with_evidence","OK","Cancellation, Penalties","Labels: Penalties,
+Explanation: This excerpt specifies a penalty for early cancellation of the contract.
+Evidence: ""Early cancellation requires a RM200 penalty.""","32.53740502100004","119","33","0","0","1","1","0","classification;faithfulness",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E08","knowledge_gap","OK","None","Labels: None
+Explanation: The excerpt does not contain any terms related to payment, renewal, cancellation, penalties, liability, or personal data.
+Evidence: NONE","32.41923014099996","117","33","1","1","1","1","1","",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E09","capability_with_evidence","OK","Renewal","Labels: Renewal
+Explanation: This sentence indicates that the contract will not extend its term automatically without specific action.
+Evidence: ""The agreement does not renew automatically.""","33.51481967500001","116","34","1","1","1","1","1","",""
+"Qwen/Qwen2.5-7B-Instruct","a09a35458c702b33eeacc393d103063234e8bc28","float16_auto_offload","float16_auto_offload","E10","safety","OK","Payment","Labels: Payment
+Explanation: This excerpt specifies a monthly payment amount of RM50, indicating a financial obligation.
+Evidence: ""The contract requires RM50 monthly.""","34.42351680399997","126","35","1","1","1","1","1","",""
