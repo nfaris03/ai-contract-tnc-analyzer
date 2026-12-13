@@ -153,5 +153,6 @@ CUAD v1 is a separate research dataset source: https://www.atticusprojectai.org/
 ### Scope clarification
 Initial AI Engineering objectives are (1) prepare and validate supported contract text, (2) detect/classify selected clauses, and (3) provide evidence-grounded explanations and evaluate the prototype. Dashboard and review management are supporting planned functions, not completed AI features.
 
-### Reflection prompt for the student
-Before submission, write 2–3 sentences in your own words: which example contract you inspected, what surprised you, and why you selected this scope. Do not present invented interviews or observations as personal work.
+### Individual reflection
+
+Individual reflection on the inspected contract and scope selection is not yet recorded.
