@@ -1,0 +1,192 @@
+[
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E01",
+    "status": "OK",
+    "output": "Labels: Payment  \nExplanation: The clause specifies the monthly amount the subscriber is required to pay.  \nEvidence: The subscriber pays RM80 each month.",
+    "latency_s": 2.1205847450000306,
+    "input_tokens": 118,
+    "output_tokens": 32
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E02",
+    "status": "OK",
+    "output": "Labels: Renewal  \nExplanation: The agreement automatically extends for 12 months unless either party provides written notice 30 days before the end of the current term.  \nEvidence: \"The agreement renews for 12 months unless notice is given 30 days before expiry.\"",
+    "latency_s": 2.969377756999961,
+    "input_tokens": 129,
+    "output_tokens": 59
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E03",
+    "status": "OK",
+    "output": "Labels: Cancellation  \nExplanation: This clause allows either party to end the agreement by providing 14 days of written notice.  \nEvidence: Either party may terminate by giving 14 days written notice.",
+    "latency_s": 2.106519192999997,
+    "input_tokens": 122,
+    "output_tokens": 43
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E04",
+    "status": "OK",
+    "output": "Labels: Payment  \nExplanation: The clause specifies a fee imposed when payment is made after the due date.  \nEvidence: Late payment incurs a RM25 charge.",
+    "latency_s": 1.6921137649999878,
+    "input_tokens": 119,
+    "output_tokens": 35
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E05",
+    "status": "OK",
+    "output": "Labels: Liability  \nExplanation: This clause limits the supplier's responsibility for any indirect or consequential damages that may arise from the contract.  \nEvidence: \"The supplier is not liable for indirect losses.\"",
+    "latency_s": 1.9756671619999793,
+    "input_tokens": 118,
+    "output_tokens": 40
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E06",
+    "status": "OK",
+    "output": "Labels: Personal Data  \nExplanation: The clause indicates that email addresses, which are personal data, can be shared with third parties (delivery partners) under specific conditions.  \nEvidence: \"Email addresses may be shared with delivery partners only.\"",
+    "latency_s": 2.704068974999984,
+    "input_tokens": 119,
+    "output_tokens": 48
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E07",
+    "status": "OK",
+    "output": "Labels: Penalties  \nExplanation: A penalty is a financial charge imposed when a contract is cancelled before its agreed term.  \nEvidence: Early cancellation requires a RM200 penalty.",
+    "latency_s": 2.1370905429999993,
+    "input_tokens": 119,
+    "output_tokens": 38
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E08",
+    "status": "OK",
+    "output": "Labels: None  \nExplanation: The excerpt only specifies the start date of the agreement and does not mention any payment, renewal, cancellation, penalties, liability, or personal data terms.  \nEvidence: NONE",
+    "latency_s": 2.0150262399999974,
+    "input_tokens": 117,
+    "output_tokens": 41
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E09",
+    "status": "OK",
+    "output": "Labels: Renewal  \nExplanation: This clause indicates that the agreement will not continue without a formal renewal process, meaning both parties must take action to extend the agreement.  \nEvidence: The agreement does not renew automatically.",
+    "latency_s": 2.1797535400000356,
+    "input_tokens": 116,
+    "output_tokens": 44
+  },
+  {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "id": "E10",
+    "status": "OK",
+    "output": "Labels: Payment  \nExplanation: The contract includes a fixed monthly fee, indicating a recurring payment obligation.  \nEvidence: \"The contract requires RM50 monthly.\"",
+    "latency_s": 1.604095113000028,
+    "input_tokens": 126,
+    "output_tokens": 33
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E01",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E02",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E03",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E04",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E05",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E06",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E07",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E08",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E09",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "NF4_4bit_fp16_compute",
+    "id": "E10",
+    "status": "Not Tested",
+    "error": "\n\ud83d\udea8 CUDA VERSION MISMATCH \ud83d\udea8\nRequested CUDA version:          13.0\nDetected PyTorch CUDA version:   13.0\nAvailable pre-compiled versions: \n  - 11.8\n  - 12.0\n  - 12.1\n  - 12.2\n  - 12.3\n  - 12.4\n  - 12.5\n  - 12.6\n  - 12.8\n  - 12.9\n\nThis means:\nThe version you're trying to use is NOT distributed with this package\n\nAttempted to use bitsandbytes native library functionality but it's not available.\n\nThis typically happens when:\n1. bitsandbytes doesn't ship with a pre-compiled binary for your CUDA version\n2. The library wasn't compiled properly during installation from source\n\nTo make bitsandbytes work, the compiled library version MUST exactly match the linked CUDA version.\nIf your CUDA version doesn't have a pre-compiled binary, you MUST compile from source.\n\nYou have two options:\n1. COMPILE FROM SOURCE (required if no binary exists):\n   https://huggingface.co/docs/bitsandbytes/main/en/installation#cuda-compile\n2. Use BNB_CUDA_VERSION to specify a DIFFERENT CUDA version from the detected one, which is installed on your machine and matching an available pre-compiled version listed above\n\nOriginal error: Configured CUDA binary not found at /usr/local/lib/python3.13/dist-packages/bitsandbytes/libbitsandbytes_cuda130.so\n\n\ud83d\udd0d Run this command for detailed diagnostics:\npython -m bitsandbytes\n\nIf you've tried everything and still have issues:\n1. Include ALL version info (operating system, bitsandbytes, pytorch, cuda, python)\n2. Describe what you've tried in detail\n3. Open an issue with this information:\n   https://github.com/bitsandbytes-foundation/bitsandbytes/issues\n\nNative code method attempted to call: lib.cquantize_blockwise_fp16_nf4()"
+  }
+]
