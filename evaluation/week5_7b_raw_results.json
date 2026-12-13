@@ -1,0 +1,112 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E01",
+    "status": "OK",
+    "output": "Labels: Payment\nExplanation: This line specifies the monthly payment amount for the service.\nEvidence: \"The subscriber pays RM80 each month.\"",
+    "latency_s": 29.573676972000044,
+    "input_tokens": 118,
+    "output_tokens": 30
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E02",
+    "status": "OK",
+    "output": "Labels: Renewal\nExplanation: This excerpt outlines the renewal period of the agreement, specifying that it automatically renews for another 12 months unless one party provides a 30-day notice to terminate.\nEvidence: \"The agreement renews for 12 months unless notice is given 30 days before expiry.\"",
+    "latency_s": 65.12317030700001,
+    "input_tokens": 129,
+    "output_tokens": 66
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E03",
+    "status": "OK",
+    "output": "Labels: Cancellation\nExplanation: This excerpt outlines a provision for cancellation of the contract, allowing either party to terminate the agreement with 14 days' written notice.\nEvidence: \"Either party may terminate by giving 14 days written notice.\"",
+    "latency_s": 50.300856318,
+    "input_tokens": 122,
+    "output_tokens": 51
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E04",
+    "status": "OK",
+    "output": "Labels: Payment, Penalties\nExplanation: The excerpt mentions a charge for late payment, which falls under payment terms and penalties for non-compliance.\nEvidence: \"Late payment incurs a RM25 charge.\"",
+    "latency_s": 43.451176841999995,
+    "input_tokens": 119,
+    "output_tokens": 44
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E05",
+    "status": "OK",
+    "output": "Labels: Liability\nExplanation: This excerpt limits the supplier's responsibility to direct losses and excludes indirect losses from their liability.\nEvidence: \"The supplier is not liable for indirect losses.\"",
+    "latency_s": 36.537450766999996,
+    "input_tokens": 118,
+    "output_tokens": 37
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E06",
+    "status": "OK",
+    "output": "Labels: Personal Data\nExplanation: This excerpt refers to the handling of personal data, specifically email addresses, by sharing them with delivery partners.\nEvidence: \"Email addresses may be shared with delivery partners only.\"",
+    "latency_s": 41.16754741099999,
+    "input_tokens": 119,
+    "output_tokens": 42
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E07",
+    "status": "OK",
+    "output": "Labels: Penalties,\nExplanation: This excerpt specifies a penalty for early cancellation of the contract.\nEvidence: \"Early cancellation requires a RM200 penalty.\"",
+    "latency_s": 32.53740502100004,
+    "input_tokens": 119,
+    "output_tokens": 33
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E08",
+    "status": "OK",
+    "output": "Labels: None\nExplanation: The excerpt does not contain any terms related to payment, renewal, cancellation, penalties, liability, or personal data.\nEvidence: NONE",
+    "latency_s": 32.41923014099996,
+    "input_tokens": 117,
+    "output_tokens": 33
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E09",
+    "status": "OK",
+    "output": "Labels: Renewal\nExplanation: This sentence indicates that the contract will not extend its term automatically without specific action.\nEvidence: \"The agreement does not renew automatically.\"",
+    "latency_s": 33.51481967500001,
+    "input_tokens": 116,
+    "output_tokens": 34
+  },
+  {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "precision": "float16_auto_offload",
+    "id": "E10",
+    "status": "OK",
+    "output": "Labels: Payment\nExplanation: This excerpt specifies a monthly payment amount of RM50, indicating a financial obligation.\nEvidence: \"The contract requires RM50 monthly.\"",
+    "latency_s": 34.42351680399997,
+    "input_tokens": 126,
+    "output_tokens": 35
+  }
+]
