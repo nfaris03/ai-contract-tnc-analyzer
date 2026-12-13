@@ -4,7 +4,7 @@
 - Project: AI-Powered Contract and Terms & Conditions Analyzer
 - Selected pathway: PDF/TXT document ingestion (Pathway A)
 - Dataset: CUAD v1 (Contract Understanding Atticus Dataset)
-- User-provided archive: CUAD_v1 (1).zip (105,883,672 bytes)
+- Source archive: CUAD_v1 (1).zip (105,883,672 bytes)
 - Dataset source: https://huggingface.co/datasets/theatticusproject/cuad
 - Dataset paper: Hendrycks et al. (2021), CUAD: An Expert-Annotated NLP Dataset for Legal Contract Review, arXiv:2103.06268.
 
@@ -75,4 +75,4 @@ CUAD supports contract-text ingestion and clause preparation and provides annota
 ## Scope decision
 Only PDF/TXT ingestion is selected because it aligns with the Topic 2 document-upload workflow. Tabular, image, JSON/API, audio and time-series pathways are outside the current project scope.
 
-**Execution note:** The notebook was executed successfully in a local Python/Jupyter kernel against the supplied archive. The notebook includes a Google Colab upload workflow, but that workflow has not been run in the student's own Colab account. The local execution evidence is recorded in the manifest.
+**Execution note:** The notebook was executed successfully in a local Python/Jupyter kernel against the supplied archive. The original notebook includes a Google Colab upload workflow; the corrected Colab output is documented separately in the Week 4 audit. The local execution evidence is recorded in the manifest.
