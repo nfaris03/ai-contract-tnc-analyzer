@@ -5,7 +5,7 @@ SAIA3113 | Nik Muhammad Faris | A24AI0070
 ## 1. Decision context and traceability
 
 UNCOVER AI supports consumers, students and small businesses reviewing English text-based contracts. The model identifies Payment, Renewal, Cancellation, Penalties, Liability and Personal Data clauses, explains terms in plain English and returns exact evidence. It does not provide legal advice. FR-02 covers classification; FR-04 explanation and source display; RAI-01 traceability and faithfulness; RAI-03 human oversight. NFR-02 targets classification macro-F1 >= 0.70 and detection F1 >= 0.75; RAI-01 targets 100% traceability and >= 90% faithful explanations. NFR-01 targets PDF processing p90 <= 30 seconds, not isolated inference latency.
-The architecture validates and extracts PDF text, cleans and chunks it, classifies and explains clauses, then displays findings for human review and authorised storage. No retrieval or fine-tuning was used. Topic 3 output data/processed/prepared_text.jsonl, matching data/week3_manifest.json, 33 records, 68,638 bytes, SHA-256 8fd6866e435e29d43bb0f2c115d179ac0edef9a9b27e0adf4c83627b34d753fa. Topic 4 GO WITH CONDITIONS: local development only; real-contract evaluation and publication remain restricted. The test uses original synthetic excerpts only, not CUAD text. The exact repository gate and manifest version should be confirmed against existing Topic 4 evidence before integration.
+The architecture validates and extracts PDF text, cleans and chunks it, classifies and explains clauses, then displays findings for human review and authorised storage. No retrieval or fine-tuning was used. Topic 3 output data/processed/prepared_text.jsonl, matching data/week3_manifest.json, 33 records, 68,638 bytes, SHA-256 8fd6866e435e29d43bb0f2c115d179ac0edef9a9b27e0adf4c83627b34d753fa. Topic 4 GO WITH CONDITIONS: local development only; real-contract evaluation and publication remain restricted. The test uses original synthetic excerpts only, not CUAD text. The output path, size and checksum correspond to the corrected manifest documented in the Week 4 audit.
 
 ## 2. Build / buy / adopt / adapt position
 
@@ -40,6 +40,10 @@ Qwen3 mislabels late fees and misses the cancellation label in a multi-label ite
 | Qwen3-4B-Instruct-2507 | 10/10 | 80% | 20% | 100% | 100% | 20% | 2.11 |
 | Qwen2.5-7B-Instruct | 10/10 | 80% | 50% | 100% | 100% | 50% | 35.48 |
 
+### Evaluation limitations
+
+Ten synthetic items make scores sensitive to individual errors (10 percentage points each), limiting generalisability. Strict all-four-criteria scoring penalises missing amounts and restrictions even when labels and evidence are correct. Unoptimised prompting and lack of domain adaptation are possible contributors; manual scoring is preliminary.
+
 ## 7. Selected model and trade-offs
 
 PROVISIONAL: Qwen/Qwen3-4B-Instruct-2507, revision cdbee75f17c01a7cc42f958dc650907174af0554, FP16 Transformers on T4. It ties 7B for best exact classification and evidence coverage with approximately two-second median inference. The 7B has stronger explanation and overall success (50%) but 35.48s median per excerpt, about 16.8 times slower. This is an inferred full-PDF latency risk, not a measured PDF p90. Explanation quality is below target. HOLD real-data integration until documentary hard filters and data permissions are resolved. No production-readiness claim.
@@ -54,8 +58,4 @@ If faithfulness remains below 90% or traceability below 100%, revise prompt and 
 
 ## 10. Decision version
 
-MSDR v1.1 | 13 December 2026 | Owner: Nik Muhammad Faris (A24AI0070) | Reviewer: not recorded. Evidence: Topic 5 Lab handout pp. 12–15; Topic 2–4 repository records; original, extended and recovery evaluation JSON, metadata, CSV and notebooks. Official model-card URLs in section 3 are verification references, not independently checked licence evidence. Decision is provisional; no further model runs claimed.
-
-
-### Evaluation limitations
-Ten synthetic items make scores sensitive to individual errors (10 percentage points each), not necessarily lower. Strict all-four-criteria scoring penalises missing amounts and restrictions even when labels and evidence are correct. Unoptimised prompting and lack of domain adaptation are possible contributors; manual scoring is preliminary. Real-data integration remains on HOLD.
+MSDR v1.1 | 13 December 2026 | Owner: Nik Muhammad Faris (A24AI0070) | Reviewer: not recorded. Evidence: Topic 5 Lab handout pp. 12–15; Topic 2–4 repository records; original, extended and recovery evaluation JSON, metadata, CSV and consolidated Python runner. Official model-card URLs in section 3 are verification references, not independently checked licence evidence. Decision is provisional; no further model runs claimed.
