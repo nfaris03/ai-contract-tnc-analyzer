@@ -8,7 +8,7 @@
 - Limitation: CUAD represents commercial contracts and may not cover consumer website T&C wording.
 
 ## Executed sample
-A matched PDF/TXT pair for the same Co-Branding and Advertising Agreement was extracted from the user-provided CUAD archive. The PDF had 9 pages and 29,376 extracted characters; the TXT contained 29,454 characters. Both sources passed non-empty text checks and SHA-256 fingerprints were recorded. These are two representations of one agreement, not two independent contracts.
+A matched PDF/TXT pair for the same Co-Branding and Advertising Agreement was extracted from the CUAD archive. The PDF had 9 pages and 29,376 extracted characters; the TXT contained 29,454 characters. Both sources passed non-empty text checks and SHA-256 fingerprints were recorded. These are two representations of one agreement, not two independent contracts.
 
 ## Pipeline stages
 1. Initialise standard workspace folders (data/raw and data/processed).
@@ -61,13 +61,14 @@ A matched PDF/TXT pair for the same Co-Branding and Advertising Agreement was ex
 - CUAD contains commercial contracts and may not represent consumer website T&Cs.
 - Heading detection is rule-based and may split unusual formats imperfectly.
 - OCR, password-protected PDFs, complex layouts, multilingual extraction, model training and clause-detection accuracy evaluation are outside this pipeline version.
-- The notebook was executed locally; the included Colab upload workflow has not been tested in the student's own Colab account.
+- The original notebook was executed locally. The corrected Colab output is documented in the Week 4 audit.
 
 ## Week 3 submission gap and reproducibility notes
-- The submitted notebook currently contains code but no saved execution outputs. The manifest documents a prior local execution; a fresh run by the student, including Cell 9, is still needed for directly inspectable execution evidence.
-- `data/processed/prepared_text.jsonl` is intentionally not public because it contains extracted contract text. To meet the output-deliverable requirement without sharing unreviewed material, produce an explicitly **synthetic** small JSONL demonstration or obtain lecturer approval for a private/authorized output submission. Do not label synthetic examples as CUAD-derived.
-- The V1 run manifest is under `data/pipeline_v1/pdf/`; executed content output is not currently in the public repository. Preserve the original local-run hashes as historical evidence; new runs should create new manifests rather than overwrite them with invented success values.
+- The submitted notebook currently contains code but no saved execution outputs. The manifest documents a prior local execution; saved execution evidence for the corrected notebook, including Cell 9, remains outstanding.
+- `data/processed/prepared_text.jsonl` is intentionally not public because it contains extracted contract text. Private submission of the prepared output remains subject to authorisation. Any synthetic demonstration must be identified separately from CUAD-derived data.
+- The V1 run manifest is under `data/pipeline_v1/pdf/`; executed content output is not currently in the public repository. The original local-run hashes are historical evidence; the corrected output and current manifest are documented in Week 4.
 - The diagram source is `docs/week3_pipeline_diagram.svg`; the requested `.png` should be exported and committed.
 
-### Reflection to complete personally
-Record where you executed the notebook, what actually failed on the first attempt, how you fixed it, and the actual Cell 9 output. These details cannot be inferred from documentation alone.
+### Individual reflection
+
+Individual execution reflection is not yet recorded.
