@@ -123,4 +123,4 @@ Potential future improvements include OCR, multilingual support, stronger docume
 | NFR-02 | End-to-end pipeline | Processing-time measurement |
 | NFR-06, RAI privacy | Storage and data-handling boundary | Data retention/access review |
 
-**Architecture image:** The editable Mermaid source is in `docs/week2_architecture_v1.md`. A separate PNG is required by the lecturer and must be generated/committed. **Student reflection:** Explain in your own words why Streamlit and a simple baseline were chosen and what would make you reconsider them.
+**Architecture image:** The editable Mermaid source is in `docs/week2_architecture_v1.md`. A separate PNG is required by the lecturer and must be generated/committed. **Individual reflection:** Not yet recorded.
