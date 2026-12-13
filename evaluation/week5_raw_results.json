@@ -1,0 +1,202 @@
+[
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E01",
+    "status": "OK",
+    "output": "Labels: Payment, Renewal, Cancellation, Penalties, Liability, Personal Data\n\nExplanation: The payment of RM80 per month is a recurring fee for service.\n\nEvidence: \"The subscriber pays RM80 each month.\"",
+    "latency_s": 1.5030160210000076,
+    "input_tokens": 118,
+    "output_tokens": 48
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E02",
+    "status": "OK",
+    "output": "Labels: Renewal, Notice Period\nExplanation: The agreement automatically renews every year for 12 months unless a party gives 30 days' notice prior to expiration.\nEvidence: \"The agreement renews for 12 months unless notice is given 30 days before expiry.\"",
+    "latency_s": 1.9087671159999218,
+    "input_tokens": 129,
+    "output_tokens": 60
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E03",
+    "status": "OK",
+    "output": "Labels: Cancellation, Penalties, Liability\n\nExplanation: The clause allows either party to terminate the agreement with a 14-day advance notice.\n\nEvidence: \"Either party may terminate by giving 14 days written notice.\"",
+    "latency_s": 1.655808697999987,
+    "input_tokens": 122,
+    "output_tokens": 47
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E04",
+    "status": "OK",
+    "output": "Labels: Payment, Penalty\nExplanation: The late payment results in an additional fee of RM25.\nEvidence: \"Late payment incurs a RM25 charge.\"",
+    "latency_s": 1.4156795819999388,
+    "input_tokens": 119,
+    "output_tokens": 35
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E05",
+    "status": "OK",
+    "output": "Labels: Liability, Penalties\nExplanation: The clause indicates that the supplier will not be held responsible for any indirect losses incurred by the customer.\nEvidence: \"The supplier is not liable for indirect losses.\"",
+    "latency_s": 1.5979392780000126,
+    "input_tokens": 118,
+    "output_tokens": 42
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E06",
+    "status": "OK",
+    "output": "Labels: None\nExplanation: The excerpt does not contain any information that would categorize into one of the specified categories such as Payment, Renewal, Cancellation, Penalties, Liability, or Personal Data.\nEvidence: NONE",
+    "latency_s": 1.4223343049999357,
+    "input_tokens": 119,
+    "output_tokens": 46
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E07",
+    "status": "OK",
+    "output": "Labels: Penalty, Liability\nExplanation: The clause specifies that early cancellation incurs a financial penalty of RM200.\nEvidence: \"Early cancellation requires a RM200 penalty.\"",
+    "latency_s": 1.2240866690000303,
+    "input_tokens": 119,
+    "output_tokens": 39
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E08",
+    "status": "OK",
+    "output": "Labels: None;\nExplanation: The provided excerpt does not contain any information that would categorize into one of the specified categories such as Payment, Renewal, Cancellation, Penalties, Liability, or Personal Data.\nEvidence: NONE",
+    "latency_s": 1.4823040640000045,
+    "input_tokens": 117,
+    "output_tokens": 47
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E09",
+    "status": "OK",
+    "output": "Labels: Renewal, Cancellation\nExplanation: The agreement will not continue indefinitely but will terminate upon expiration unless renewed by both parties.\nEvidence: \"The agreement does not renew automatically.\"",
+    "latency_s": 1.1953659900000275,
+    "input_tokens": 116,
+    "output_tokens": 38
+  },
+  {
+    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "id": "E10",
+    "status": "OK",
+    "output": "Labels: Payment, Renewal, Cancellation, Penalties, Liability, Personal Data\nExplanation: This contract is for a recurring payment of RM50 per month without any renewal options or penalties mentioned.\nEvidence: \"The contract requires RM50 monthly.\"",
+    "latency_s": 1.6401432360000854,
+    "input_tokens": 126,
+    "output_tokens": 53
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E01",
+    "status": "OK",
+    "output": "Labels: None\nExplanation: The excerpt does not mention any specific categories or terms that apply to the payment.\nEvidence: None",
+    "latency_s": 0.652592322999908,
+    "input_tokens": 125,
+    "output_tokens": 27
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E02",
+    "status": "OK",
+    "output": "Labels: None\nExplanation: The excerpt refers to the renewal of the agreement for 12 months unless notice is given 30 days before expiry.\nEvidence: None",
+    "latency_s": 0.8965253890000895,
+    "input_tokens": 136,
+    "output_tokens": 37
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E03",
+    "status": "OK",
+    "output": "Labels: None\nExplanation: The excerpt indicates that either party can terminate the contract by giving 14 days written notice.\nEvidence: None",
+    "latency_s": 0.8608127069999227,
+    "input_tokens": 128,
+    "output_tokens": 30
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E04",
+    "status": "OK",
+    "output": "Explanation: The applicable category is \"Penalties\". The relevant terms are \"Late payment\" and \"RM25 charge\".\nEvidence: Late payment, RM25 charge",
+    "latency_s": 0.9202827269998579,
+    "input_tokens": 124,
+    "output_tokens": 37
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E05",
+    "status": "OK",
+    "output": "Labels: None\nExplanation: The excerpt mentions that the supplier is not liable for indirect losses.\nEvidence: None",
+    "latency_s": 0.6028146700000434,
+    "input_tokens": 124,
+    "output_tokens": 24
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E06",
+    "status": "OK",
+    "output": "Labels: None\nExplanation: The excerpt mentions that email addresses may be shared with delivery partners only.\nEvidence: None",
+    "latency_s": 0.6216248649998306,
+    "input_tokens": 125,
+    "output_tokens": 25
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E07",
+    "status": "OK",
+    "output": "Explanation: The applicable category is \"Cancellation\". The relevant terms are \"Early cancellation\" and \"RM200 penalty\".\nEvidence: Early cancellation requires a RM200 penalty.",
+    "latency_s": 1.1624373419999756,
+    "input_tokens": 125,
+    "output_tokens": 41
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E08",
+    "status": "OK",
+    "output": "Labels: None, Explanation: The excerpt does not mention any applicable clauses or terms. Evidence: None.",
+    "latency_s": 0.7188618329998917,
+    "input_tokens": 123,
+    "output_tokens": 22
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E09",
+    "status": "OK",
+    "output": "Labels: None, Explanation: The agreement does not renew automatically; Evidence: None.",
+    "latency_s": 0.560585747999994,
+    "input_tokens": 122,
+    "output_tokens": 18
+  },
+  {
+    "model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "revision": "31b70e2e869a7173562077fd711b654946d38674",
+    "id": "E10",
+    "status": "OK",
+    "output": "Labels: Payment, Renewal, Cancellation, None\nExplanation: The contract requires a monthly payment of RM50.\nEvidence: The contract specifies a monthly payment of RM50.",
+    "latency_s": 1.3372138360000463,
+    "input_tokens": 133,
+    "output_tokens": 41
+  }
+]
