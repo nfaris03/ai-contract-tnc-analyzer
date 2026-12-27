@@ -42,7 +42,7 @@ A matched PDF/TXT pair for the same Co-Branding and Advertising Agreement was ex
 - Input files found and inspected: PASS.
 - PDF text extraction: PASS (9 pages; 29,376 characters).
 - TXT UTF-8 decoding: PASS (29,454 characters).
-- Prepared output exists and is non-empty: PASS (69,860 bytes; 33 records).
+- Prepared output exists and is non-empty: PASS (69,860 bytes; 33 records) in the historical local run. The corrected Week 4 output is 68,638 bytes with 33 records.
 - JSONL reload matches in-memory records: PASS.
 - All chunks non-empty: PASS.
 - Repeatability: PASS; second run produced identical structure-aware chunks.
@@ -64,10 +64,10 @@ A matched PDF/TXT pair for the same Co-Branding and Advertising Agreement was ex
 - The original notebook was executed locally. The corrected Colab output is documented in the Week 4 audit.
 
 ## Week 3 submission gap and reproducibility notes
-- The submitted notebook currently contains code but no saved execution outputs. The manifest documents a prior local execution; saved execution evidence for the corrected notebook, including Cell 9, remains outstanding.
+- `notebooks/week3_pipeline.ipynb` contains the code without outputs. `notebooks/week3_pipeline_executed.ipynb` contains the Google Colab run with saved outputs, including the repeatability check and the Week 4 ID correction. Contract text shown in 17 output lines was removed before publication; no other output was changed.
 - `data/processed/prepared_text.jsonl` is intentionally not public because it contains extracted contract text. Private submission of the prepared output remains subject to authorisation. Any synthetic demonstration must be identified separately from CUAD-derived data.
 - The V1 run manifest is under `data/pipeline_v1/pdf/`; executed content output is not currently in the public repository. The original local-run hashes are historical evidence; the corrected output and current manifest are documented in Week 4.
-- The diagram source is `docs/week3_pipeline_diagram.svg`; the requested `.png` should be exported and committed.
+- The diagram source is `docs/week3_pipeline_diagram.svg`; the exported image is `docs/week3_pipeline_diagram.png`.
 
 ### Individual reflection
 

@@ -1,5 +1,7 @@
 # Week 2 – System Architecture v1
 
+![System architecture v1](week2_architecture_v1.png)
+
 The following Mermaid diagram is the editable source version of the initial architecture diagram.
 
 ```mermaid

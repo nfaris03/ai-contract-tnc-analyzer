@@ -114,3 +114,5 @@ A model should not be considered successful solely because it produces fluent ex
 | Review workflow (if built) | Test stored status, search, notes, PDF export | Passed/total test cases | Define before implementation | Review features behave as specified |
 
 **Important:** These are planning thresholds, not measured model results. Specify document counts, annotation protocol, hardware and error cases before claiming success.
+
+**Alignment note (27 December 2026):** Topics 5 and 6 measured explanation faithfulness as a pass or not-pass score against RAI-01 (at least 90% faithful) in `week2_requirements.md`. The 1–5 rating (mean of at least 4) remains the planned measure for clarity in later user evaluation.

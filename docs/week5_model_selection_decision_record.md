@@ -59,3 +59,5 @@ If faithfulness remains below 90% or traceability below 100%, revise prompt and 
 ## 10. Decision version
 
 MSDR v1.1 | 13 December 2026 | Owner: Nik Muhammad Faris (A24AI0070) | Reviewer: not recorded. Evidence: Topic 5 Lab handout pp. 12–15; Topic 2–4 repository records; original, extended and recovery evaluation JSON, metadata, CSV and consolidated Python runner. Official model-card URLs in section 3 are verification references, not independently checked licence evidence. Decision is provisional; no further model runs claimed.
+
+**Addendum (27 December 2026):** The [official model card](https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507) lists Apache-2.0 for Qwen3-4B-Instruct-2507, which addresses the licence part of H4 for the preferred model. Licences for the other candidates and hosting terms for real contracts remain unresolved. Topic 6 results are in the [Week 6 Integration Report](week6_integration_report.md). The decision remains PROVISIONAL.

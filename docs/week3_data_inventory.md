@@ -56,8 +56,8 @@ The selected approach is structure-aware chunking because it attempts to keep cl
 ## B4 – Outputs and validation
 - Prepared output: data/processed/prepared_text.jsonl (generated locally; contains extracted contract text and is not committed to the public repository).
 - Prepared records: 33 chunks (18 from PDF + 15 from TXT).
-- Prepared output size: 69,860 bytes.
-- Prepared output SHA-256: 628db70cdb428d6e3ca3d1858999c818e812a84cca0bbe8628e880408146aca0.
+- Prepared output size: 69,860 bytes (historical local run; the corrected Week 4 output is 68,638 bytes).
+- Prepared output SHA-256: 628db70cdb428d6e3ca3d1858999c818e812a84cca0bbe8628e880408146aca0 (historical local run; the corrected value is in `data/week3_manifest.json`).
 - JSONL read-back matched the in-memory records; all chunks were non-empty.
 - A second preparation run produced identical structure-aware chunks.
 - Source and output checksums were recorded in data/week3_manifest.json.
