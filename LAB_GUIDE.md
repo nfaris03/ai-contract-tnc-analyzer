@@ -13,7 +13,7 @@
 
 ## Evidence and limitations
 
-The Week 3 pipeline manifest records historical execution; the corrected Week 4 manifest describes the 33-record output with unique identifiers. Original contract text and prepared excerpts are not published pending rights and privacy review.
+The Week 3 pipeline manifest records historical execution; the corrected Week 4 manifest describes the 33-record output with unique identifiers. Original contract text and prepared excerpts are not included in the current files, pending rights and privacy review. Short excerpts appeared in an earlier notebook version and remain in the Git history.
 
 Week 5 contains synthetic evaluation evidence for four models. The consolidated runner has not been independently rerun. The preferred model remains provisional, and real-contract integration is on HOLD.
 

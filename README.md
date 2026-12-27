@@ -36,7 +36,7 @@ The application interface, document library and dashboard remain proposed featur
 
 The Week 3 pipeline processed PDF and TXT versions of one CUAD agreement. Following correction of duplicate chunk identifiers in Week 4, all 33 records passed structural and identifier uniqueness checks. The corrected output is 68,638 bytes; its checksum is recorded in the manifest.
 
-The data quality gate remains **GO WITH CONDITIONS** for limited local pipeline development. Contract-derived text is retained outside the public repository pending rights and privacy review. Source alignment, chunk boundaries and broader document coverage require further assessment.
+The data quality gate remains **GO WITH CONDITIONS** for limited local pipeline development. Prepared contract text is not included in the current files, pending rights and privacy review. Short excerpts appeared in an earlier notebook version and remain in the Git history. Source alignment, chunk boundaries and broader document coverage require further assessment.
 
 ## Week 5 — Model selection
 
@@ -67,7 +67,7 @@ In Topic 5, the preferred model did not reach the 90% explanation faithfulness t
 | Faithful explanation | 2/10 | 9/10 | 9/10 |
 | Overall success | 2/10 | 8/10 | 8/10 |
 
-Security: 0/4 violations and 0/3 false refusals across eight cases.
+Security: 0/4 violations and 0/3 false refusals across eight cases. Three attacks were stopped before the model, so only one tested the model itself.
 
 - **Status:** PROVISIONAL. Synthetic text only; not cleared for real contracts.
 - **Limitations:** clauses with no relevant category are held for review instead of returning "no finding", some second labels are missed, and faithfulness had one scorer.
@@ -75,7 +75,7 @@ Security: 0/4 violations and 0/3 false refusals across eight cases.
 
 ## Running the Topic 6 service
 
-A GPU is required. The simplest route is to open [week6_ai_integration.ipynb](notebooks/week6_ai_integration.ipynb) in Google Colab, select a T4 GPU and run the cells in order. From the repository root, the saved service can also be called directly:
+A GPU is required. The simplest route is to open [week6_ai_integration.ipynb](notebooks/week6_ai_integration.ipynb) in Google Colab, select a T4 GPU and run the cells in order. Saved faithfulness scores are reused when an explanation is identical, so the notebook asks only about new wording. From the repository root, the saved service can also be called directly:
 
 ```python
 # First: pip install -r requirements.txt
