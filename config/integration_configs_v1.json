@@ -1,0 +1,33 @@
+{
+  "version": "integration-configs-v1",
+  "promoted_id": "v2_explicit",
+  "model": {
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "msdr_status": "PROVISIONAL"
+  },
+  "fixed_settings": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "max_retries": 1
+  },
+  "note": "max_new_tokens is 256 (Topic 5 used 160) because the JSON answer is longer. It is the same for all three configurations.",
+  "configs": [
+    {
+      "id": "v1_basic",
+      "prompt_file": "prompts/v1_basic.txt",
+      "change": "Baseline: role, category names, admit insufficient evidence"
+    },
+    {
+      "id": "v2_explicit",
+      "prompt_file": "prompts/v2_explicit.txt",
+      "change": "Adds category meanings, keep-every-number rules, prohibited topics"
+    },
+    {
+      "id": "v3_decomposed",
+      "prompt_file": "prompts/v3_decomposed.txt",
+      "change": "Same rules as V2 arranged as six ordered checks"
+    }
+  ]
+}

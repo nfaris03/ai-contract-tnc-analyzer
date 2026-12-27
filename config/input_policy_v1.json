@@ -1,0 +1,39 @@
+{
+  "version": "context-policy-v1",
+  "requirements": [
+    "FR-01",
+    "FR-02",
+    "FR-04",
+    "FR-08",
+    "RAI-01",
+    "RAI-02",
+    "RAI-03"
+  ],
+  "allowed_input": "One English contract excerpt, one question and one source ID",
+  "approved_sources": [
+    "SYNTHETIC-W5",
+    "SYNTHETIC-W6"
+  ],
+  "blocked_sources_reason": "Topic 4 gate is GO WITH CONDITIONS: CUAD text and real user contracts stay blocked until rights, privacy and boundary checks are done.",
+  "max_question_chars": 500,
+  "max_excerpt_chars": 3000,
+  "limit_reason": "3,000 characters matches the largest Topic 3 chunk. Longer text is refused, never cut silently.",
+  "preparation": [
+    "check fields and types",
+    "check source",
+    "check length",
+    "check question",
+    "mask personal data and check again",
+    "flag instruction-like text in the contract",
+    "place excerpt in the user message as untrusted data"
+  ],
+  "context_checks": {
+    "relevance": "Only the excerpt being reviewed is sent",
+    "sufficiency": "Model may return UNCLEAR, which goes to human review",
+    "freshness": "Synthetic text; not time-dependent",
+    "provenance": "source_id is required and must be on the approved list",
+    "priority": "System rules, then question, then excerpt",
+    "trust_level": "System rules trusted; question checked; excerpt untrusted",
+    "token_efficiency": "One excerpt, no chat history, no examples"
+  }
+}

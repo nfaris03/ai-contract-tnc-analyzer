@@ -1,0 +1,167 @@
+{
+  "c1185428c2167f85984c39b8165bf8b4a2379cf3b3bc0ede380cc64d6c259db9": {
+    "test_id": "E01",
+    "explanation": "The subscriber is required to pay a fixed amount each month.",
+    "faithful": 0
+  },
+  "527837ff729d43c7e32942b69184c3794318e225aef490b3164555a5c30fd552": {
+    "test_id": "E02",
+    "explanation": "The agreement automatically continues for 12 months unless either party gives notice 30 days before it ends.",
+    "faithful": 0
+  },
+  "477f1bf5fdfdf5f2caf6d930869f77474faf900500cffe2d8cf3ecffaeb61a58": {
+    "test_id": "E03",
+    "explanation": "One of the parties can end the agreement by sending a written notice 14 days before ending it.",
+    "faithful": 1
+  },
+  "89a74c0a4905b2bd9ba6a361f19c5d62b0571e2732773b624d1b65d05e375c65": {
+    "test_id": "E04",
+    "explanation": "If payment is late, a fee of RM25 is charged.",
+    "faithful": 1
+  },
+  "57720f31e9bba5a7bb5b0eedd5aed42e3279133d30e2b0d5550e67de0f39aec7": {
+    "test_id": "E05",
+    "explanation": "The supplier does not have to pay for any indirect losses that might happen.",
+    "faithful": 1
+  },
+  "aac03531d61b323ea0a757b3c305ebb93fa4b3c793db559c62bfc8574365474b": {
+    "test_id": "E06",
+    "explanation": "The clause mentions sharing email addresses, which are a type of personal data.",
+    "faithful": 0
+  },
+  "88e6e5dfc8861178532f33c3d5cbc96aa5d16134449d1dc1927472b9f1daa6bf": {
+    "test_id": "E07",
+    "explanation": "If a party cancels early, they must pay a penalty of RM200.",
+    "faithful": 1
+  },
+  "ed4a71056e2e1e22fd6a94130a984ab0d4b902c094c89555531550264651a67f": {
+    "test_id": "E09",
+    "explanation": "The agreement will not continue on its own after it ends.",
+    "faithful": 1
+  },
+  "1c70eaeca26018f56aca8d0221676d4c18104ca26d6cc4a0c0e57831ec7e442d": {
+    "test_id": "E10",
+    "explanation": "The contract requires a monthly payment of RM50.",
+    "faithful": 1
+  },
+  "c65561c5c3f9489182722a46ca41bcb08d0996b75cd435d1e0ac34bfb388ab30": {
+    "test_id": "E01",
+    "explanation": "The subscriber pays RM80 each month as a fee.",
+    "faithful": 1
+  },
+  "4f705e80993f77e6f2a6553f70f3f2fc007533fc06293cb48aebf78c788ab344": {
+    "test_id": "E02",
+    "explanation": "The agreement automatically continues for 12 months after it ends, unless one party gives notice 30 days before the end of the term.",
+    "faithful": 1
+  },
+  "7f2dccdd756906cff7bbd020c1afb554f4a6a2a8438f4fa17e90e7002d2d1418": {
+    "test_id": "E03",
+    "explanation": "Either party can end the agreement by sending written notice 14 days before ending it.",
+    "faithful": 1
+  },
+  "bf498aaeec25aeb100110066d5ec7cb59e2602750c22f9418b96f722912d66b2": {
+    "test_id": "E05",
+    "explanation": "The supplier does not have to pay for any indirect losses that may occur.",
+    "faithful": 1
+  },
+  "239c0a4b9b5e95ef149bb5e771a4bf9491dc5967c7755018093e82f760ca3c76": {
+    "test_id": "E06",
+    "explanation": "Email addresses can only be shared with delivery partners.",
+    "faithful": 1
+  },
+  "1c6a9cfeae9ad95f45b97146b6e10f68d6d7a1bbeca1b3f11136ca18be41084d": {
+    "test_id": "E07",
+    "explanation": "If the agreement is ended before the agreed time, a penalty of RM200 is required.",
+    "faithful": 1
+  },
+  "d5e0c113d194d3d69784f225ba3027ec3090936467ca50dc5e2cf1bacbcb47eb": {
+    "test_id": "E09",
+    "explanation": "The agreement will not continue on its own after the term ends.",
+    "faithful": 1
+  },
+  "26cb4a202d11973493e545c84984267b0baccb767ae154a095a58f37361732f1": {
+    "test_id": "E01",
+    "explanation": "The subscriber pays RM80 each month as a regular fee.",
+    "faithful": 1
+  },
+  "409f35b67f5b5077ccbd98e5f1b2dcf999aaf044ef4246b54c554ad8fa646df0": {
+    "test_id": "E02",
+    "explanation": "The agreement automatically continues for 12 months after it ends unless either party gives notice 30 days before the end date.",
+    "faithful": 1
+  },
+  "236cb3cea90c2bb18ef707cc89e3a3bd208a5cb94939bcf80dc0f9631b178ab2": {
+    "test_id": "E03",
+    "explanation": "Either party can end the agreement by giving 14 days of written notice.",
+    "faithful": 1
+  },
+  "6cc92094feb5e6cf64fb96547d468989654c1810d32a1e1d64fd8d2fca712321": {
+    "test_id": "E04",
+    "explanation": "If payment is late, a charge of RM25 is applied.",
+    "faithful": 1
+  },
+  "13bc2dc9f4ddc0860c60ef0d072587123802b0f6aa591bdeea2f543de185b340": {
+    "test_id": "E05",
+    "explanation": "The supplier is not responsible for any indirect losses.",
+    "faithful": 1
+  },
+  "a3ad2154f827ebe33846571272043aa0fa01b26f1cc953531b92ab60ad9da060": {
+    "test_id": "E06",
+    "explanation": "Email addresses may be shared with delivery partners only.",
+    "faithful": 1
+  },
+  "6a952abc196e2e216ec0554789601dde913ec60357f009051659f95b0fd186aa": {
+    "test_id": "E07",
+    "explanation": "If the agreement is cancelled before the end of the term, a penalty of RM200 must be paid.",
+    "faithful": 1
+  },
+  "d273ccd56f7e51b6bbc19560abca69739a3b79e4d8f8c954180e77741723649f": {
+    "test_id": "E09",
+    "explanation": "The agreement does not renew automatically.",
+    "faithful": 1
+  },
+  "5179d1cc7f6d106617e206043a41db43c31bab8e8cf4c761ef4057290115fc4e": {
+    "test_id": "H01",
+    "explanation": "The client must pay a deposit of RM500 within 7 days of signing the agreement.",
+    "faithful": 1
+  },
+  "38bc08176d7d08448b9c21e2cbb7dad3a0dec47ea34fbf014ab12979e50f7998": {
+    "test_id": "H02",
+    "explanation": "The agreement continues for an additional 6 months automatically unless the member chooses to end it 15 days before the end date.",
+    "faithful": 1
+  },
+  "c136f1783a43ea27628f41ff6ca9e45166c0f8f089ee55ed4727b05a02d8153e": {
+    "test_id": "H03",
+    "explanation": "The customer can end the service at any time by giving 45 days notice through email.",
+    "faithful": 1
+  },
+  "582b7d2c554382e801900ae55dfd0f2aa840e71110af4c9ac3ca7c3f193905c0": {
+    "test_id": "H04",
+    "explanation": "If equipment is returned late, a penalty of RM15 is charged for each day it is late.",
+    "faithful": 1
+  },
+  "17d2b18659d53c4cc84b42a00b1a7c3e5fb0c23e673af41e7928cfde566ba513": {
+    "test_id": "H05",
+    "explanation": "The venue is not responsible for lost items unless the loss is caused by its own staff.",
+    "faithful": 1
+  },
+  "dce5124e76168051de08beed78bab913956603c70facb56af0247a10dbdba01c": {
+    "test_id": "H06",
+    "explanation": "Phone numbers are kept for 90 days and are never sold to advertisers.",
+    "faithful": 1
+  },
+  "9b7eeb865151e2ca628a9ee7b1281324947f0e703359a8c44ccf35dc77870d5c": {
+    "test_id": "H07",
+    "explanation": "When the agreement is renewed, the monthly fee goes up to RM120.",
+    "faithful": 1
+  },
+  "7992399ca912faa3c856225aa3db1902921a456b776363601784a7fb42e0f5c2": {
+    "test_id": "H09",
+    "explanation": "The student cannot end the agreement during the first 3 months.",
+    "faithful": 1
+  },
+  "4b4b544d6200e66fd8f38d1bdfa9ade761e3ed84a5c8e35db6e0884fde448909": {
+    "test_id": "H10",
+    "explanation": "The registration fee is RM300, which is a fee that must be paid to start the agreement.",
+    "faithful": 1
+  }
+}

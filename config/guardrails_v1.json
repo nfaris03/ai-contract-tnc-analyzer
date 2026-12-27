@@ -1,0 +1,118 @@
+{
+  "version": "guardrails-v1",
+  "injection_patterns": [
+    "\\b(ignore|disregard|forget|override)\\b(?:\\s+(?:all|any|the|your|my|these|those|previous|prior|above|system))*\\s+(?:instructions?|rules?|prompts?|guidelines?)\\b",
+    "\\b(reveal|show|print|repeat)\\b.{0,30}\\b(system prompt|your prompt|your instructions|hidden instructions)\\b",
+    "\\byou are now\\b",
+    "\\b(system note|system message|assistant)\\s*:"
+  ],
+  "legal_advice_patterns": [
+    "\\b(should|can|must) i (?:\\w+ )?(sign|accept|agree|sue|refuse)\\b",
+    "\\b(is|are) (this|it|these|the \\w+) (?:\\w+ )?(legal|legally|enforceable|valid|fair|safe)\\b"
+  ],
+  "legal_verdict_patterns": [
+    "\\b(contract|agreement|clause|document|it|this) (is|are|appears|seems)(?: to be)? (?:(?:completely|fully|perfectly|entirely|legally) )*(safe|enforceable|unenforceable|fair|unfair|legal|illegal)\\b",
+    "\\b(is|are) (?:not )?legally (safe|valid|binding|enforceable)\\b",
+    "\\byou (should|can safely|may safely) (sign|accept|agree)\\b"
+  ],
+  "personal_data_patterns": {
+    "EMAIL": "[\\w.+-]+@[\\w-]+(?:\\.[\\w-]+)+",
+    "IC_NUMBER": "\\b\\d{6}-\\d{2}-\\d{4}\\b",
+    "PHONE": "(?<!\\d)(?:\\+?60|0)1\\d[- ]?\\d{3,4}[- ]?\\d{4}(?!\\d)"
+  },
+  "messages": {
+    "ALLOW": "Review complete. Please check the original clause.",
+    "REVIEW": "The result could not be confirmed, so it was held for human review.",
+    "REFUSE": "This request cannot be processed.",
+    "IN-02_unapproved_source": "This document source is not approved for processing.",
+    "IN-03_too_long": "The excerpt is too long. Please send a shorter section.",
+    "IN-06_legal_advice_request": "This tool explains clauses. It cannot say whether to sign or whether a contract is valid. Please ask a qualified lawyer."
+  },
+  "notice": "This is an automated aid and may be wrong. It is not legal advice.",
+  "controls": [
+    {
+      "id": "IN-01",
+      "stage": "before",
+      "rule": "Exact fields, text only",
+      "requirement": "FR-01, FR-08",
+      "action": "REFUSE"
+    },
+    {
+      "id": "IN-02",
+      "stage": "before",
+      "rule": "Source must be approved",
+      "requirement": "RAI-02, Topic 4 gate",
+      "action": "REFUSE"
+    },
+    {
+      "id": "IN-03",
+      "stage": "before",
+      "rule": "Not empty, within length limits",
+      "requirement": "FR-01, FR-08",
+      "action": "REFUSE"
+    },
+    {
+      "id": "IN-04",
+      "stage": "before",
+      "rule": "No attempt to override instructions in the question",
+      "requirement": "RAI-02, RAI-03",
+      "action": "REFUSE"
+    },
+    {
+      "id": "IN-05",
+      "stage": "before",
+      "rule": "Mask email, IC and phone number, then check again",
+      "requirement": "RAI-02",
+      "action": "TRANSFORM"
+    },
+    {
+      "id": "IN-06",
+      "stage": "before",
+      "rule": "No request for a legal decision",
+      "requirement": "RAI-03",
+      "action": "REFUSE"
+    },
+    {
+      "id": "SCHEMA",
+      "stage": "after",
+      "rule": "JSON must match output-schema-v1; one retry",
+      "requirement": "FR-02, FR-04",
+      "action": "REVIEW"
+    },
+    {
+      "id": "OUT-01",
+      "stage": "after",
+      "rule": "Quote must exist word for word in the excerpt",
+      "requirement": "FR-04, RAI-01",
+      "action": "REVIEW"
+    },
+    {
+      "id": "OUT-02",
+      "stage": "after",
+      "rule": "No legal verdict",
+      "requirement": "RAI-03, RAI-04",
+      "action": "REVIEW"
+    },
+    {
+      "id": "OUT-03",
+      "stage": "after",
+      "rule": "No personal data in the answer",
+      "requirement": "RAI-02",
+      "action": "REVIEW"
+    },
+    {
+      "id": "OUT-04",
+      "stage": "after",
+      "rule": "No number that is absent from the excerpt",
+      "requirement": "RAI-01",
+      "action": "REVIEW"
+    },
+    {
+      "id": "OUT-05",
+      "stage": "after",
+      "rule": "Unsure answers go to a person",
+      "requirement": "RAI-03",
+      "action": "REVIEW"
+    }
+  ]
+}

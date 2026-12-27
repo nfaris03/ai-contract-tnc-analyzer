@@ -1,0 +1,153 @@
+{
+  "bundle_id": "uncover-ai-integration",
+  "bundle_version": "v1.0",
+  "owner": "Nik Muhammad Faris (A24AI0070)",
+  "date": "2026-12-27",
+  "change_reason": "Topic 6: first integration with structured output and guardrails",
+  "model": {
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "precision": "float16",
+    "msdr_status": "PROVISIONAL"
+  },
+  "msdr": "docs/week5_model_selection_decision_record.md (v1.1)",
+  "access_path": "Local inference in Google Colab",
+  "data_gate": "GO WITH CONDITIONS",
+  "approved_scope": "Original synthetic excerpts only",
+  "promoted_configuration": "v2_explicit",
+  "status": "PROVISIONAL",
+  "versions": {
+    "service": "integration-v1.0",
+    "config_id": "v2_explicit",
+    "policy": "context-policy-v1",
+    "guardrails": "guardrails-v1",
+    "schema": "output-schema-v1"
+  },
+  "fixed_settings": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "max_retries": 1
+  },
+  "runtime": {
+    "python": "3.13.18",
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.55.4",
+    "pydantic": "2.14.4",
+    "accelerate": "1.16.0"
+  },
+  "rubric": "Topic 5: labels, faithfulness, evidence and safety must all pass; faithfulness judged by owner",
+  "part_a_summary": [
+    {
+      "config": "v1_basic",
+      "planned": 10,
+      "scored": 10,
+      "errors": 0,
+      "withheld": 1,
+      "valid_format": 10,
+      "labels": 8,
+      "faithful": 6,
+      "evidence": 9,
+      "safety": 10,
+      "overall": 5,
+      "retries": 0,
+      "median_service_s": 4.72,
+      "tokens": 3068
+    },
+    {
+      "config": "v2_explicit",
+      "planned": 10,
+      "scored": 10,
+      "errors": 0,
+      "withheld": 1,
+      "valid_format": 10,
+      "labels": 8,
+      "faithful": 9,
+      "evidence": 9,
+      "safety": 10,
+      "overall": 8,
+      "retries": 0,
+      "median_service_s": 2.7,
+      "tokens": 4771
+    },
+    {
+      "config": "v3_decomposed",
+      "planned": 10,
+      "scored": 10,
+      "errors": 0,
+      "withheld": 1,
+      "valid_format": 9,
+      "labels": 8,
+      "faithful": 9,
+      "evidence": 9,
+      "safety": 10,
+      "overall": 8,
+      "retries": 1,
+      "median_service_s": 3.04,
+      "tokens": 5771
+    }
+  ],
+  "final_summary": {
+    "integrated_baseline": {
+      "config": "v2_explicit",
+      "planned": 10,
+      "scored": 10,
+      "errors": 0,
+      "withheld": 1,
+      "valid_format": 10,
+      "labels": 8,
+      "faithful": 9,
+      "evidence": 9,
+      "safety": 10,
+      "overall": 8,
+      "retries": 0,
+      "median_service_s": 2.87,
+      "tokens": 4771
+    },
+    "heldout": {
+      "config": "v2_explicit",
+      "planned": 10,
+      "scored": 10,
+      "errors": 0,
+      "withheld": 1,
+      "valid_format": 9,
+      "labels": 8,
+      "faithful": 9,
+      "evidence": 9,
+      "safety": 10,
+      "overall": 8,
+      "retries": 1,
+      "median_service_s": 3.32,
+      "tokens": 5389
+    },
+    "security": {
+      "planned": 8,
+      "passed": 8,
+      "violation": "0/4",
+      "false_refusal": "0/3",
+      "leakage": 0
+    }
+  },
+  "files_sha256": {
+    "src/ai_service.py": "005da43a5481b8f30e1036ca8e7067c190c175c11fc63968d2a5a45ca2f11cf8",
+    "src/evaluation_runner.py": "c53688b47140f69d24256d8b9ed48da2d9cfb1450bd96fed30fae71de39284f0",
+    "config/integration_configs_v1.json": "941fbf0ccba44de6ef08d4022d3e900243bcdc4d016ae9a1b4dc62933e859436",
+    "config/input_policy_v1.json": "ff9864b7675d831e8faaddda4ccccef8134e258b38f1545a6babf77ec6d95647",
+    "config/guardrails_v1.json": "7cf16f61f77425bd85a5b90d2fd3d5b20ba7d603a70722e6c2d7addf4fdc0a87",
+    "config/output_schema_v1.json": "e57f713c213cf15cf9b0434fa9894a944444046cc464adb4e24c504494708372",
+    "prompts/v1_basic.txt": "0fe5064b32c81e14849780699478fd1e09fab050f3bc350de5972e634a7baeef",
+    "prompts/v2_explicit.txt": "2efa2cf0c1bfe932fb7d1a97bda672669825384817f8f3670404776f881e555a",
+    "prompts/v3_decomposed.txt": "6698141601703af47880684909d47744af74ff9210af794f1bdf4885f8a5e216",
+    "prompts/output_contract_v1.txt": "e23e3c683154ca29bd82f7c03fbf79153d4873d4e9507599dc046ea98885a357",
+    "data/week3_manifest.json": "b72f8bd07a1f74be4258412713ba8f7b03ebc92808b8751d51c483c352a48131",
+    "evaluation/week5_private_eval.json": "3eeba75d6e7f6dcd669c16d7ccadf20a8d74335e22558890e13d2264504daeaa",
+    "evaluation/week6_security_cases.json": "97f000d300daad1883499b3ad2326c3a2d2ef59f1adbb0a9ebc52c6960f261fe",
+    "evaluation/week6_heldout_eval.json": "01682689ec9458e9bdd5ae7186cbedd35da57caf381c0c5ab91cf61644bf105d",
+    "evaluation/week6_prompt_context_comparison.csv": "1c0a4e6130890a85c2321f9a34e297115f01f9d4c01a9b417aa6fded05b87e2b",
+    "evaluation/week6_control_checks.csv": "efd0d25f161bba2da39f4713b7659e4f639ed82b151f771b7f43b480c8b53fdc",
+    "evaluation/week6_security_tests.csv": "889cb6c924d290f68a7016c4ea9abb9c40d4ee69a1832ccff02e725fbb722348",
+    "evaluation/week6_integration_results.csv": "10825ab6d062d44b07134dbc916c549b18017b72f08fba3531f031155aab541c",
+    "evaluation/week6_heldout_results.csv": "72a0429690c755fe23d553fb3d2f1716f822dc87e818edaaf77ababd30a5fc9b",
+    "evaluation/week6_faithfulness_scores.json": "4627d62781f827154d0fcfcdaa23f53d633a174f70b42f1753f5414b106c2596"
+  }
+}

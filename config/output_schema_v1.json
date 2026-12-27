@@ -1,0 +1,55 @@
+{
+  "version": "output-schema-v1",
+  "json_schema": {
+    "additionalProperties": false,
+    "description": "The only answer shape the application accepts from the model.",
+    "properties": {
+      "status": {
+        "enum": [
+          "FOUND",
+          "NO_FINDING",
+          "UNCLEAR"
+        ],
+        "title": "Status",
+        "type": "string"
+      },
+      "labels": {
+        "items": {
+          "enum": [
+            "Payment",
+            "Renewal",
+            "Cancellation",
+            "Penalties",
+            "Liability",
+            "Personal Data"
+          ],
+          "type": "string"
+        },
+        "title": "Labels",
+        "type": "array"
+      },
+      "explanation": {
+        "title": "Explanation",
+        "type": "string"
+      },
+      "evidence": {
+        "title": "Evidence",
+        "type": "string"
+      }
+    },
+    "required": [
+      "status",
+      "labels",
+      "explanation",
+      "evidence"
+    ],
+    "title": "ClauseResult",
+    "type": "object"
+  },
+  "extra_rules": [
+    "FOUND needs at least one label and a quote",
+    "NO_FINDING needs labels [] and evidence NONE",
+    "No duplicate labels"
+  ],
+  "invalid_output": "One retry, then REVIEW. Raw text is not returned."
+}

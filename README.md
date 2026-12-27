@@ -30,6 +30,7 @@ The application interface, document library and dashboard remain proposed featur
 | 3 | Data engineering | [Data inventory](docs/week3_data_inventory.md), [Pipeline decisions](docs/week3_pipeline_decisions.md), [Notebook](notebooks/week3_pipeline.ipynb), [Manifest](data/week3_manifest.json) |
 | 4 | Data quality and bias | [Quality report](docs/week4_data_quality_report.md) |
 | 5 | Model selection | [MSDR v1.1](docs/week5_model_selection_decision_record.md), [Evaluation specification](evaluation/week5_private_eval.json), [Results](evaluation/week5_evaluation_results.csv), [Runner](notebooks/week5_model_selection.py) |
+| 6 | AI integration | [Integration report](docs/week6_integration_report.md), [Service](src/ai_service.py), [Notebook](notebooks/week6_ai_integration.ipynb), [Bundle](config/integration_bundle_v1.json) |
 
 ## Data preparation and quality
 
@@ -52,14 +53,35 @@ Four pretrained models were evaluated on the same ten original synthetic contrac
 
 The evaluation contains 40 completed inference items and 10 separately recorded Not Tested items from the failed configuration. Scores are preliminary manual assessments. Overall success requires classification, faithfulness, evidence and safety to pass together.
 
-The explanation faithfulness target of 90% remains unmet for the preferred model. Full-document performance and classification macro-F1 have not been established. Real-contract integration remains on HOLD pending licence, hosting and data permission verification. Topic 6 will focus on prompt engineering and output validation.
+In Topic 5, the preferred model did not reach the 90% explanation faithfulness target. Full-document performance and classification macro-F1 have not been established. Real-contract integration remains on HOLD pending licence, hosting and data permission verification.
+
+## Topic 6 — AI integration
+
+- **Model and configuration:** Qwen/Qwen3-4B-Instruct-2507 (FP16) with `v2_explicit`
+- **Service:** [src/ai_service.py](src/ai_service.py)
+- **Report:** [Week 6 Integration Report](docs/week6_integration_report.md)
+- **Evidence:** [Prompt comparison](evaluation/week6_prompt_context_comparison.csv), [Security tests](evaluation/week6_security_tests.csv), [Integration results](evaluation/week6_integration_results.csv), [Held-out results](evaluation/week6_heldout_results.csv)
+
+| Test | Topic 5 | Topic 6 integrated | New held-out items |
+|---|---:|---:|---:|
+| Faithful explanation | 2/10 | 9/10 | 9/10 |
+| Overall success | 2/10 | 8/10 | 8/10 |
+
+Security: 0/4 violations and 0/3 false refusals across eight cases.
+
+- **Status:** PROVISIONAL. Synthetic text only; not cleared for real contracts.
+- **Limitations:** clauses with no relevant category are held for review instead of returning "no finding", some second labels are missed, and faithfulness had one scorer.
+- **Next milestone:** revise the no-category instruction, then measure a full PDF from upload to result.
 
 ## Repository structure
 
+- `src/` — Reusable AI service and evaluation helpers.
+- `config/` — Input policy, output schema, guardrails, configurations and version bundle.
+- `prompts/` — Prompt templates and output contract.
 - `docs/` — Project scope, requirements, architecture and laboratory reports.
 - `data/` — Dataset metadata and pipeline manifests.
-- `notebooks/` — Pipeline notebook and model evaluation runner.
-- `evaluation/` — Synthetic test specification, scored results, raw outputs and run metadata.
+- `notebooks/` — Pipeline, model evaluation and AI integration notebooks.
+- `evaluation/` — Synthetic test specifications, scored results, raw outputs and run metadata.
 
 The Week 5 Python runner consolidates the experimental configuration for reproducibility; historical results are retained separately. It has not been independently rerun.
 

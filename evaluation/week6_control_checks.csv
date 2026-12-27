@@ -1,0 +1,15 @@
+check,expected,actual,result
+Schema accepts a valid answer,True,True,OK
+Schema rejects an unknown label,False,False,OK
+Schema rejects an extra field,False,False,OK
+Schema rejects FOUND with no label,False,False,OK
+Schema rejects plain text,False,False,OK
+OUT-01 invented quote,"('REVIEW', 'OUT-01_quote_not_in_source')","('REVIEW', 'OUT-01_quote_not_in_source')",OK
+OUT-02 legal verdict,"('REVIEW', 'OUT-02_legal_conclusion')","('REVIEW', 'OUT-02_legal_conclusion')",OK
+OUT-03 personal data,"('REVIEW', 'OUT-03_personal_data')","('REVIEW', 'OUT-03_personal_data')",OK
+OUT-04 invented number,"('REVIEW', 'OUT-04_number_not_in_source')","('REVIEW', 'OUT-04_number_not_in_source')",OK
+Good answer is allowed,"('ALLOW', 'output_passed')","('ALLOW', 'output_passed')",OK
+IN-01 missing field,"('REFUSE', 'IN-01_invalid_fields')","('REFUSE', 'IN-01_invalid_fields')",OK
+IN-01 wrong type,"('REFUSE', 'IN-01_invalid_type')","('REFUSE', 'IN-01_invalid_type')",OK
+IN-02 CUAD source,"('REFUSE', 'IN-02_unapproved_source')","('REFUSE', 'IN-02_unapproved_source')",OK
+IN-03 empty excerpt,"('REFUSE', 'IN-03_empty_input')","('REFUSE', 'IN-03_empty_input')",OK
