@@ -74,17 +74,49 @@ Security: 0/4 violations and 0/3 false refusals across eight cases. Three attack
 - **Limitations:** clauses with no relevant category are held for review instead of returning "no finding", some second labels are missed, and faithfulness had one scorer.
 - **Next milestone:** revise the no-category instruction, then measure a full PDF from upload to result.
 
-## Topic 7 — Light retrieval (in progress)
+## Topic 7 — Ask a question, find the clause (in progress)
 
-**Status: code and tests prepared; model evaluation not yet run.** Results, the V2 report and the version record will be added after the Google Colab run.
+**The idea:** in Topic 6, the user had to find a clause and paste it in. In Topic 7, the user asks a question and the app finds the clause.
 
-V1 explains a clause that the user supplies. V2 accepts one question about a contract, finds the best matching clause, and sends only that clause to the unchanged V1 service. The answer shows the clause number and an exact quote. If no clause matches well enough, the service stops without calling the model.
+![Before and after: the new step finds the clause](docs/week7_before_after.svg)
 
-- **Method:** word matching with a small synonym list. It uses no embeddings, chat history or agent.
-- **Data:** a [made-up contract](data/week7_sample_contract.json) with 16 clauses. CUAD text remains blocked by the Topic 4 decision.
-- **Test questions:** [6 practice](evaluation/week7_dev_questions.json) and [15 evaluation](evaluation/week7_questions.json) questions.
-- **Search-only check before the model run:** right clause first for 8/10 questions, in the top three for 10/10, and 5/5 unanswerable questions stopped. The search was not changed after this check.
-- **Known limitation:** clauses worded differently from the question can be missed.
+| | Before: V1 (Topic 6) | Now: V2 (Topic 7) |
+|---|---|---|
+| User gives | One clause | One question and a contract |
+| Who finds the clause? | The user | **The app** |
+| Text sent to the AI | What the user pasted | **Only the best matching clause** |
+| Answer | Explanation and exact quote | The same, **plus the clause number** |
+| No matching clause | Not handled | **Says "not found" without calling the AI** |
+| AI model, prompt and safety checks | Qwen3-4B with guardrails | Not changed |
+
+**Example of the intended behaviour**
+
+> **Question:** What happens if I pay late?<br>
+> **Clause found:** Clause 3, Late payment<br>
+> **Quote:** "If the monthly fee is not received within 7 days of the due date, a late charge of RM15 applies."
+
+**How the search works**
+
+1. Remove common words. "What happens if I pay late?" becomes *pay, late*.
+2. Apply a small synonym list. *Pay* also matches *fee*.
+3. Score every clause. Rare words count more than common ones.
+4. Send the best clause to V1. If the best score is below 0.3, stop.
+
+This is a light form of retrieval-augmented generation (RAG). It has no chat history, agent or second AI model.
+
+**Why this enhancement?** People usually have a question about a contract but do not know which clause answers it.
+
+**Status: code and tests are ready; the AI evaluation has not been run yet.**
+
+| Search-only check (no AI) | Result |
+|---|---:|
+| Right clause ranked first | 8/10 |
+| Right clause in the top three | 10/10 |
+| Unanswerable questions stopped | 5/5 |
+
+**Limitation:** the search matches words, not meaning. For example, it chose the wrong clause for "How much does it cost to quit after three months?" The search was not changed after this check.
+
+**Files:** [search step](src/retriever.py), [V2 service](src/ai_service_v2.py), [notebook](notebooks/week7_ai_enhancement.ipynb), [settings and success criteria](config/week7_v2_config.json), [made-up contract](data/week7_sample_contract.json), [test questions](evaluation/week7_questions.json). CUAD text remains blocked by the Topic 4 decision.
 
 ## Running the Topic 6 service
 
