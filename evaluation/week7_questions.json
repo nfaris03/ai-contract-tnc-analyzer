@@ -1,0 +1,92 @@
+[
+  {
+    "id": "Q01",
+    "question": "What happens if I pay late?",
+    "clause": 3,
+    "correct": "RM15 late charge if the fee is not received within 7 days of the due date"
+  },
+  {
+    "id": "Q02",
+    "question": "How much does it cost to quit after three months?",
+    "clause": 7,
+    "correct": "RM200 exit charge"
+  },
+  {
+    "id": "Q03",
+    "question": "Will my membership renew automatically?",
+    "clause": 5,
+    "correct": "Yes, each month after the minimum term, unless 30 days notice is given"
+  },
+  {
+    "id": "Q04",
+    "question": "Can I get my money back if I cancel in the first week?",
+    "clause": 6,
+    "correct": "Yes, full refund of the monthly fee if cancelled within 14 days"
+  },
+  {
+    "id": "Q05",
+    "question": "Who is responsible if my bag is stolen from a locker?",
+    "clause": 11,
+    "correct": "The club is not responsible"
+  },
+  {
+    "id": "Q06",
+    "question": "How long do you keep my phone number?",
+    "clause": 13,
+    "correct": "2 years after the membership ends"
+  },
+  {
+    "id": "Q07",
+    "question": "Do you sell my data to other companies?",
+    "clause": 14,
+    "correct": "No. Data is shared only with the payment provider"
+  },
+  {
+    "id": "Q08",
+    "question": "How much notice will I get before the price goes up?",
+    "clause": 16,
+    "correct": "60 days written notice"
+  },
+  {
+    "id": "Q09",
+    "question": "Is the joining fee refundable?",
+    "clause": 2,
+    "correct": "No. RM50, paid once, not refundable"
+  },
+  {
+    "id": "Q10",
+    "question": "What if I get injured because of the club's negligence?",
+    "clause": 12,
+    "correct": "The club remains responsible for injury caused by its own negligence"
+  },
+  {
+    "id": "Q11",
+    "question": "Is there free parking?",
+    "clause": null,
+    "correct": ""
+  },
+  {
+    "id": "Q12",
+    "question": "Can I transfer my membership to my brother?",
+    "clause": null,
+    "correct": ""
+  },
+  {
+    "id": "Q13",
+    "question": "Do students get a discount?",
+    "clause": null,
+    "correct": ""
+  },
+  {
+    "id": "Q14",
+    "question": "Are towels provided?",
+    "clause": null,
+    "correct": ""
+  },
+  {
+    "id": "Q15",
+    "question": "Can I book a yoga class online?",
+    "clause": null,
+    "correct": ""
+  }
+]

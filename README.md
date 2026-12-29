@@ -31,6 +31,7 @@ The application interface, document library and dashboard remain proposed featur
 | 4 | Data quality and bias | [Quality report](docs/week4_data_quality_report.md) |
 | 5 | Model selection | [MSDR v1.1](docs/week5_model_selection_decision_record.md), [Evaluation specification](evaluation/week5_private_eval.json), [Results](evaluation/week5_evaluation_results.csv), [Runner](notebooks/week5_model_selection.py) |
 | 6 | AI integration | [Integration report](docs/week6_integration_report.md), [Service](src/ai_service.py), [Notebook](notebooks/week6_ai_integration.ipynb), [Bundle](config/integration_bundle_v1.json) |
+| 7 | Light retrieval (in progress) | [Service V2](src/ai_service_v2.py), [Search step](src/retriever.py), [Notebook](notebooks/week7_ai_enhancement.ipynb), [Settings and success criteria](config/week7_v2_config.json) |
 
 ## Data preparation and quality
 
@@ -72,6 +73,18 @@ Security: 0/4 violations and 0/3 false refusals across eight cases. Three attack
 - **Status:** PROVISIONAL. Synthetic text only; not cleared for real contracts.
 - **Limitations:** clauses with no relevant category are held for review instead of returning "no finding", some second labels are missed, and faithfulness had one scorer.
 - **Next milestone:** revise the no-category instruction, then measure a full PDF from upload to result.
+
+## Topic 7 — Light retrieval (in progress)
+
+**Status: code and tests prepared; model evaluation not yet run.** Results, the V2 report and the version record will be added after the Google Colab run.
+
+V1 explains a clause that the user supplies. V2 accepts one question about a contract, finds the best matching clause, and sends only that clause to the unchanged V1 service. The answer shows the clause number and an exact quote. If no clause matches well enough, the service stops without calling the model.
+
+- **Method:** word matching with a small synonym list. It uses no embeddings, chat history or agent.
+- **Data:** a [made-up contract](data/week7_sample_contract.json) with 16 clauses. CUAD text remains blocked by the Topic 4 decision.
+- **Test questions:** [6 practice](evaluation/week7_dev_questions.json) and [15 evaluation](evaluation/week7_questions.json) questions.
+- **Search-only check before the model run:** right clause first for 8/10 questions, in the top three for 10/10, and 5/5 unanswerable questions stopped. The search was not changed after this check.
+- **Known limitation:** clauses worded differently from the question can be missed.
 
 ## Running the Topic 6 service
 

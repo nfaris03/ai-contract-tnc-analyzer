@@ -1,0 +1,87 @@
+{
+  "title": "Contoh Fitness Club membership agreement (fictional)",
+  "source_id": "SYNTHETIC-W6",
+  "note": "Original made-up contract for testing. Not a real company or a real agreement. It uses the synthetic source ID approved in Topic 6.",
+  "clauses": [
+    {
+      "number": 1,
+      "title": "Monthly fee",
+      "text": "The member shall pay RM120 each month, due on the 5th day of the month."
+    },
+    {
+      "number": 2,
+      "title": "Joining fee",
+      "text": "A joining fee of RM50 is paid once and is not refundable."
+    },
+    {
+      "number": 3,
+      "title": "Late payment",
+      "text": "If the monthly fee is not received within 7 days of the due date, a late charge of RM15 applies."
+    },
+    {
+      "number": 4,
+      "title": "Minimum term",
+      "text": "The membership runs for a minimum term of 12 months from the start date."
+    },
+    {
+      "number": 5,
+      "title": "Renewal",
+      "text": "After the minimum term, the membership renews automatically each month unless the member gives 30 days notice."
+    },
+    {
+      "number": 6,
+      "title": "Cooling-off period",
+      "text": "The member may cancel within 14 days of the start date and receive a full refund of the monthly fee."
+    },
+    {
+      "number": 7,
+      "title": "Early exit",
+      "text": "A member who cancels after 14 days but before the minimum term ends must pay an exit charge of RM200."
+    },
+    {
+      "number": 8,
+      "title": "Medical pause",
+      "text": "The member may pause the membership for up to 3 months with a letter from a doctor. No monthly fee is charged during the pause."
+    },
+    {
+      "number": 9,
+      "title": "Opening hours",
+      "text": "The club opens from 6 am to 11 pm every day."
+    },
+    {
+      "number": 10,
+      "title": "Guests",
+      "text": "A member may bring one guest each month for RM20 per visit."
+    },
+    {
+      "number": 11,
+      "title": "Lockers",
+      "text": "The club is not responsible for items lost or stolen from the lockers."
+    },
+    {
+      "number": 12,
+      "title": "Injury",
+      "text": "The club is not liable for injury caused by misuse of equipment, but it remains responsible for injury caused by its own negligence."
+    },
+    {
+      "number": 13,
+      "title": "Keeping personal data",
+      "text": "The club keeps the member's name, phone number and attendance records for 2 years after the membership ends."
+    },
+    {
+      "number": 14,
+      "title": "Sharing personal data",
+      "text": "The club shares member data only with its payment provider and does not sell it."
+    },
+    {
+      "number": 15,
+      "title": "Club rules",
+      "text": "Members must wear sports shoes and wipe the equipment after use."
+    },
+    {
+      "number": 16,
+      "title": "Price changes",
+      "text": "The club must give 60 days written notice before increasing the monthly fee."
+    }
+  ]
+}

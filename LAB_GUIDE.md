@@ -10,6 +10,7 @@
 | 4 — Data quality | [Data quality and bias report](docs/week4_data_quality_report.md) |
 | 5 — Model selection | [MSDR](docs/week5_model_selection_decision_record.md), [Test specification](evaluation/week5_private_eval.json), [Scored results](evaluation/week5_evaluation_results.csv), [Runner](notebooks/week5_model_selection.py) |
 | 6 — AI integration | [Report](docs/week6_integration_report.md), [Service](src/ai_service.py), [Notebook](notebooks/week6_ai_integration.ipynb), [Prompt comparison](evaluation/week6_prompt_context_comparison.csv), [Security tests](evaluation/week6_security_tests.csv), [Integration results](evaluation/week6_integration_results.csv), [Bundle](config/integration_bundle_v1.json) |
+| 7 — Light retrieval (in progress) | [Service V2](src/ai_service_v2.py), [Search step](src/retriever.py), [Notebook](notebooks/week7_ai_enhancement.ipynb), [Settings](config/week7_v2_config.json), [Sample contract](data/week7_sample_contract.json), [Questions](evaluation/week7_questions.json). Model evaluation not yet run |
 
 ## Evidence and limitations
 

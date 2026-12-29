@@ -1,0 +1,38 @@
+[
+  {
+    "id": "T01",
+    "question": "How much is the monthly fee?",
+    "clause": 1,
+    "correct": "RM120 each month, due on the 5th"
+  },
+  {
+    "id": "T02",
+    "question": "What time does the gym open?",
+    "clause": 9,
+    "correct": "6 am to 11 pm every day"
+  },
+  {
+    "id": "T03",
+    "question": "Can I pause my membership if I am sick?",
+    "clause": 8,
+    "correct": "Yes, up to 3 months with a doctor's letter; no fee during the pause"
+  },
+  {
+    "id": "T04",
+    "question": "Can I bring a friend?",
+    "clause": 10,
+    "correct": "Yes, one guest a month, RM20 per visit"
+  },
+  {
+    "id": "T05",
+    "question": "Is there a swimming pool?",
+    "clause": null,
+    "correct": ""
+  },
+  {
+    "id": "T06",
+    "question": "Do you offer personal training?",
+    "clause": null,
+    "correct": ""
+  }
+]
