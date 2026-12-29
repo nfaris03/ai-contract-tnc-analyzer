@@ -31,7 +31,7 @@ The application interface, document library and dashboard remain proposed featur
 | 4 | Data quality and bias | [Quality report](docs/week4_data_quality_report.md) |
 | 5 | Model selection | [MSDR v1.1](docs/week5_model_selection_decision_record.md), [Evaluation specification](evaluation/week5_private_eval.json), [Results](evaluation/week5_evaluation_results.csv), [Runner](notebooks/week5_model_selection.py) |
 | 6 | AI integration | [Integration report](docs/week6_integration_report.md), [Service](src/ai_service.py), [Notebook](notebooks/week6_ai_integration.ipynb), [Bundle](config/integration_bundle_v1.json) |
-| 7 | Light retrieval (in progress) | [Service V2](src/ai_service_v2.py), [Search step](src/retriever.py), [Notebook](notebooks/week7_ai_enhancement.ipynb), [Settings and success criteria](config/week7_v2_config.json) |
+| 7 | Ask a simple question (in progress) | [Service V2](src/ai_service_v2.py), [Search step](src/retriever.py), [Notebook](notebooks/week7_ai_enhancement.ipynb), [Settings and success criteria](config/week7_v2_config.json) |
 
 ## Data preparation and quality
 
@@ -74,28 +74,26 @@ Security: 0/4 violations and 0/3 false refusals across eight cases. Three attack
 - **Limitations:** clauses with no relevant category are held for review instead of returning "no finding", some second labels are missed, and faithfulness had one scorer.
 - **Next milestone:** revise the no-category instruction, then measure a full PDF from upload to result.
 
-## Topic 7 — Ask a question, find the clause (in progress)
+## Topic 7 — New upgrade: ask a simple question (in progress)
 
-**The idea:** in Topic 6, the user had to find a clause and paste it in. In Topic 7, the user asks a question and the app finds the clause.
+**Before (Topic 6):** the AI identifies the type of clause and explains it in simple English. The user has to find the clause first.
 
-| | Before: V1 (Topic 6) | Now: V2 (Topic 7) |
+**Now (Topic 7):** the user can also ask a simple question about the contract. The app finds the matching clause, answers the question and shows the evidence from the contract.
+
+**Example questions**, using a made-up gym contract:
+
+| The user asks | Expected answer | Evidence from the contract |
 |---|---|---|
-| User gives | One clause | One question and a contract |
-| Who finds the clause? | The user | **The app** |
-| What the AI reads | What the user pasted | **Only the best matching clause** |
-| Answer | Explanation and exact quote | The same, **plus the clause number** |
-| No matching clause | Not handled | **Says "not found" without calling the AI** |
-| AI model and safety checks | Qwen3-4B with guardrails | Not changed |
+| What happens if I pay late? | You pay an extra RM15 if the fee is not received within 7 days of the due date | Clause 3: "If the monthly fee is not received within 7 days of the due date, a late charge of RM15 applies." |
+| Is the joining fee refundable? | No. The RM50 joining fee is not refundable | Clause 2: "A joining fee of RM50 is paid once and is not refundable." |
+| Do you sell my data to other companies? | No. It is shared only with the payment provider | Clause 14: "The club shares member data only with its payment provider and does not sell it." |
+| Is there free parking? | No matching clause was found | None. The AI is not called, so it cannot guess |
 
-**Example of the intended behaviour:** a user asks, "What happens if I pay late?" The app compares the question with every clause and finds Clause 3, Late payment. The AI then explains only that clause and shows the exact quote, so the user can check it.
+**Why this helps:** users can check one thing quickly without reading the whole contract, and the evidence lets them confirm the answer themselves.
 
-**Why this enhancement?** People usually have a question about a contract but do not know which clause answers it. Reading the whole contract takes time.
+**What it does not do:** it answers one question at a time and is not a chatbot. It does not give legal advice, so questions such as "Should I sign this?" are refused.
 
-**What it is not:** it is not a chatbot. It answers one question at a time and does not give legal advice.
-
-**Status:** the search step has been checked, but the full AI evaluation has not been run yet. The search ranked the right clause first for 8 of 10 questions and in the top three for all 10. It also stopped all 5 questions that the contract cannot answer.
-
-**Limitation:** the search matches words, not meaning, so it can miss a clause that is worded differently from the question.
+**Status:** the search step has been checked, but the full AI test has not been run yet. The search ranked the right clause first for 8 of 10 questions and stopped all 5 questions that the contract cannot answer. It matches words, not meaning, so it can miss a clause that is worded differently.
 
 **Evidence:** [notebook](notebooks/week7_ai_enhancement.ipynb), [V2 service](src/ai_service_v2.py), [made-up contract](data/week7_sample_contract.json), [test questions](evaluation/week7_questions.json), [success criteria](config/week7_v2_config.json).
 
