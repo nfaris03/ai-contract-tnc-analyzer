@@ -76,9 +76,15 @@ Security: 0/4 violations and 0/3 false refusals across eight cases. Three attack
 
 ## Topic 7 — New upgrade: ask a simple question (in progress)
 
-**Before (Topic 6):** the AI identifies the type of clause and explains it in simple English. The user has to find the clause first.
+**Original idea:** the user uploads a contract. The AI analyses it, points out the parts that may be concerning, explains them in simple English and gives each one an attention level.
 
-**Now (Topic 7):** the user can also ask a simple question about the contract. The app finds the matching clause, answers the question and shows the evidence from the contract.
+**New upgrade:** the user can also ask a simple question about the contract. The app finds the matching clause, answers the question and shows the evidence from the contract.
+
+| | Original idea | With the new upgrade |
+|---|---|---|
+| User does | Uploads a contract | Uploads a contract **and can ask a question** |
+| AI does | Points out concerning parts and gives an attention level | The same, **and answers the question** |
+| User gets | A list of parts to read carefully | The same, **plus an answer with evidence from the contract** |
 
 **Example questions**, using a made-up gym contract:
 
@@ -93,7 +99,7 @@ Security: 0/4 violations and 0/3 false refusals across eight cases. Three attack
 
 **What it does not do:** it answers one question at a time and is not a chatbot. It does not give legal advice, so questions such as "Should I sign this?" are refused.
 
-**Status:** the search step has been checked, but the full AI test has not been run yet. The search ranked the right clause first for 8 of 10 questions and stopped all 5 questions that the contract cannot answer. It matches words, not meaning, so it can miss a clause that is worded differently.
+**Status:** the table shows the full design. Contract upload and the attention level are planned but not built yet; the current version explains one clause at a time and uses a prepared text contract for questions. For the question feature, the search step has been checked, but the full AI test has not been run yet. The search ranked the right clause first for 8 of 10 questions and stopped all 5 questions that the contract cannot answer. It matches words, not meaning, so it can miss a clause that is worded differently.
 
 **Evidence:** [notebook](notebooks/week7_ai_enhancement.ipynb), [V2 service](src/ai_service_v2.py), [made-up contract](data/week7_sample_contract.json), [test questions](evaluation/week7_questions.json), [success criteria](config/week7_v2_config.json).
 
