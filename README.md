@@ -99,8 +99,6 @@ Security: 0/4 violations and 0/3 false refusals across eight cases. Three attack
 
 **What it does not do:** it answers one question at a time and is not a chatbot. It does not give legal advice, so questions such as "Should I sign this?" are refused.
 
-**Status:** the table shows the full design. Contract upload and the attention level are planned but not built yet; the current version explains one clause at a time and uses a prepared text contract for questions. For the question feature, the search step has been checked, but the full AI test has not been run yet. The search ranked the right clause first for 8 of 10 questions and stopped all 5 questions that the contract cannot answer. It matches words, not meaning, so it can miss a clause that is worded differently.
-
 **Evidence:** [notebook](notebooks/week7_ai_enhancement.ipynb), [V2 service](src/ai_service_v2.py), [made-up contract](data/week7_sample_contract.json), [test questions](evaluation/week7_questions.json), [success criteria](config/week7_v2_config.json).
 
 ## Running the Topic 6 service
